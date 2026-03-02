@@ -1,49 +1,34 @@
-# ⚙️ Setup and Installation
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>⚙️ Setup and Installation</h1>
+<h2>Prerequisites</h2>
 
-## Prerequisites
-- [Node.js](https://nodejs.org/) (LTS version)
-- [Git](https://git-scm.com/)
-- [VS Code](https://code.visualstudio.com/)
+Tool | Purpose | Link
+-- | -- | --
+Node.js (LTS) | JavaScript runtime | https://nodejs.org/
+Git | Version control | https://git-scm.com/
+VS Code | Code editor | https://code.visualstudio.com/
 
-## Clone & Install
-```bash
-git clone https://github.com/YOUR_USERNAME/playwright-practice.git
-cd playwright-practice
-npm install
-npx playwright install
-```
 
-## Run Tests
-```bash
-# Run all tests
-npx playwright test
-
-# Run with UI mode
-npx playwright test --ui
-
-# Run a specific file
-npx playwright test tests/basics/login.spec.ts
-
-# Show HTML report
-npx playwright show-report
-```
-
-## .gitignore Configuration
-
-Always exclude these auto-generated folders:
-```
-allure-results/
+<hr>
+<h2>.gitignore Configuration</h2>
+<p>These folders are auto-generated and should never be committed:</p>
+<pre><code>allure-results/
 allure-report/
 node_modules/
 playwright-report/
 test-results/
-```
-
-### Already committed Allure files? Remove them:
-```bash
-git rm -r --cached allure-results/
+.env
+</code></pre>
+<h3>Already committed Allure folders? Remove them:</h3>
+<pre><code class="language-bash">git rm -r --cached allure-results/
 git rm -r --cached allure-report/
 git add .gitignore
-git commit -m "chore: remove allure reports from tracking"
+git commit -m "chore: remove allure reports from tracking and add to gitignore"
 git push
-```
+</code></pre>
+<blockquote>
+<p>✅ After this, the folders are ignored in future commits but still exist locally.</p>
+</blockquote></body></html><!--EndFragment-->
+</body>
+</html>
